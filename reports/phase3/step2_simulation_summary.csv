@@ -1,0 +1,4 @@
+Sample size,Number of repetitions,Minimum sample mean,Maximum sample mean
+30,5000,58.62666666666667,113.89333333333333
+100,5000,68.993,95.465
+500,5000,75.1342,86.861
